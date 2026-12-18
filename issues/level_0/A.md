@@ -29,7 +29,7 @@
 ```html
 <section class="features">
     <div class="container">
-        <h2>学校生活をもっと便理に</h2>
+        <h2>学校生活をもっと便利に</h2>
         <!-- ↑ 誤字を修正しましょう -->
         <div class="feature-grid">
 ```
